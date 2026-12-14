@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T13:37:46.281Z",
+  "generatedAt": "2026-12-14T19:28:05.665Z",
   "queryCount": 28,
   "pagesPerQuery": 3,
-  "rawRepositoryHits": 5797,
-  "deduplicatedCandidates": 5334,
+  "rawRepositoryHits": 6114,
+  "deduplicatedCandidates": 5729,
   "rejectedBeforeEvidence": 0,
   "readmeChecked": 240,
-  "readmeRuleMatched": 211,
-  "valueSignalsFound": 209,
+  "readmeRuleMatched": 214,
+  "valueSignalsFound": 190,
   "publishedCandidates": 1000
 }
